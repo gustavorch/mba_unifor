@@ -1,0 +1,81 @@
+              Nome  Media                        Situacao
+     Maria Barbosa  3.825              Reprovado por Nota
+      Gabriel Lima  3.475              Reprovado por Nota
+      Leandro Reis  4.050 Reprovado por Nota e Frequência
+       Carla Costa  5.900              Reprovado por Nota
+     Felipe Mendes  5.425 Reprovado por Nota e Frequência
+   Juliana Martins  6.400 Reprovado por Nota e Frequência
+       Paulo Gomes  5.200              Reprovado por Nota
+   Leticia Andrade  7.175                        Aprovado
+  Isabela Oliveira  5.750 Reprovado por Nota e Frequência
+     Arthur Vieira  3.900              Reprovado por Nota
+     Lorena Vieira  5.975 Reprovado por Nota e Frequência
+        Andre Dias  4.250              Reprovado por Nota
+      Ana Ferreira  5.375 Reprovado por Nota e Frequência
+      Marcos Lopes  6.800              Reprovado por Nota
+Roberto Nascimento  5.300 Reprovado por Nota e Frequência
+    Priscila Rocha  6.025 Reprovado por Nota e Frequência
+   Livia Rodrigues  5.650 Reprovado por Nota e Frequência
+  Patricia Moreira  3.250 Reprovado por Nota e Frequência
+      Enzo Martins  2.125 Reprovado por Nota e Frequência
+      Camila Lopes  4.875              Reprovado por Nota
+    Tatiana Campos  3.775              Reprovado por Nota
+     Gustavo Souza  4.100 Reprovado por Nota e Frequência
+   Rodrigo Andrade  4.750              Reprovado por Nota
+     Beatriz Rocha  2.900 Reprovado por Nota e Frequência
+ Alexandre Ribeiro  7.350                        Aprovado
+     Thiago Barros  4.825              Reprovado por Nota
+ Heitor Nascimento  3.875 Reprovado por Nota e Frequência
+      Samuel Rocha  3.375 Reprovado por Nota e Frequência
+    Bruna Monteiro  4.225              Reprovado por Nota
+       Ana Andrade  3.875 Reprovado por Nota e Frequência
+   Tatiana Correia  5.650              Reprovado por Nota
+     Clara Moreira  3.250              Reprovado por Nota
+    Fernando Moura  3.950 Reprovado por Nota e Frequência
+     Fabio Barbosa  4.000              Reprovado por Nota
+      Bianca Ramos  6.025 Reprovado por Nota e Frequência
+       Amanda Dias  7.175        Reprovado por Frequência
+    Leonardo Costa  5.150 Reprovado por Nota e Frequência
+    Gabriela Nunes  7.000                        Aprovado
+ Raquel Nascimento  6.925              Reprovado por Nota
+   Eduardo Martins  3.800 Reprovado por Nota e Frequência              Nome  Media                        Situacao
+     Maria Barbosa  3.825              Reprovado por Nota
+      Gabriel Lima  3.475              Reprovado por Nota
+      Leandro Reis  4.050 Reprovado por Nota e Frequência
+       Carla Costa  5.900              Reprovado por Nota
+     Felipe Mendes  5.425 Reprovado por Nota e Frequência
+   Juliana Martins  6.400 Reprovado por Nota e Frequência
+       Paulo Gomes  5.200              Reprovado por Nota
+   Leticia Andrade  7.175                        Aprovado
+  Isabela Oliveira  5.750 Reprovado por Nota e Frequência
+     Arthur Vieira  3.900              Reprovado por Nota
+     Lorena Vieira  5.975 Reprovado por Nota e Frequência
+        Andre Dias  4.250              Reprovado por Nota
+      Ana Ferreira  5.375 Reprovado por Nota e Frequência
+      Marcos Lopes  6.800              Reprovado por Nota
+Roberto Nascimento  5.300 Reprovado por Nota e Frequência
+    Priscila Rocha  6.025 Reprovado por Nota e Frequência
+   Livia Rodrigues  5.650 Reprovado por Nota e Frequência
+  Patricia Moreira  3.250 Reprovado por Nota e Frequência
+      Enzo Martins  2.125 Reprovado por Nota e Frequência
+      Camila Lopes  4.875              Reprovado por Nota
+    Tatiana Campos  3.775              Reprovado por Nota
+     Gustavo Souza  4.100 Reprovado por Nota e Frequência
+   Rodrigo Andrade  4.750              Reprovado por Nota
+     Beatriz Rocha  2.900 Reprovado por Nota e Frequência
+ Alexandre Ribeiro  7.350                        Aprovado
+     Thiago Barros  4.825              Reprovado por Nota
+ Heitor Nascimento  3.875 Reprovado por Nota e Frequência
+      Samuel Rocha  3.375 Reprovado por Nota e Frequência
+    Bruna Monteiro  4.225              Reprovado por Nota
+       Ana Andrade  3.875 Reprovado por Nota e Frequência
+   Tatiana Correia  5.650              Reprovado por Nota
+     Clara Moreira  3.250              Reprovado por Nota
+    Fernando Moura  3.950 Reprovado por Nota e Frequência
+     Fabio Barbosa  4.000              Reprovado por Nota
+      Bianca Ramos  6.025 Reprovado por Nota e Frequência
+       Amanda Dias  7.175        Reprovado por Frequência
+    Leonardo Costa  5.150 Reprovado por Nota e Frequência
+    Gabriela Nunes  7.000                        Aprovado
+ Raquel Nascimento  6.925              Reprovado por Nota
+   Eduardo Martins  3.800 Reprovado por Nota e Frequência
